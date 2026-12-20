@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+mindloop_backup_*.json
+.venv/
